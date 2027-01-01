@@ -1,7 +1,7 @@
 import { defineManifest } from "@crxjs/vite-plugin";
 import packageJson from "../package.json";
 
-export default defineManifest({
+export default defineManifest<string>({
   name: "persist-chatgpt-conversation",
   version: packageJson.version,
   description: "Persist ChatGPT conversations",
